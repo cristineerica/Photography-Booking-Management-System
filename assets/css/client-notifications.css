@@ -1,0 +1,989 @@
+
+.cd-main.cn-main {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-height: 100vh;
+}
+
+.cn-main .cd-welcome {
+    width: 100%;
+    min-height: 130px;
+}
+
+.cn-main .cd-footer {
+    margin-top: auto;
+}
+
+.cn-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.cn-alert .icon {
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.cn-success {
+    background: #e6f5ec;
+    border-color: #c9e8d5;
+    color: #267958;
+}
+
+.cn-error {
+    background: #fceaea;
+    border-color: #f0caca;
+    color: #b64b4b;
+}
+
+
+.cn-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.cn-stat-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-width: 0;
+    padding: 16px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(55, 30, 85, 0.04);
+}
+
+.cn-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+
+    flex-shrink: 0;
+    border-radius: 10px;
+
+    font-size: 20px;
+}
+
+.cn-stat-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    min-width: 0;
+}
+
+.cn-stat-info span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cn-stat-info strong {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.cn-stat-info small {
+    font-size: 10px;
+    line-height: 1.5;
+    color: #746780;
+}
+
+/* TOTAL NOTIFICATIONS */
+
+.cn-stat-total {
+    background: #f0e5fc;
+    border-color: #e4d5f2;
+    color: #7549bd;
+}
+
+.cn-stat-total .cn-stat-icon {
+    background: #e3d2f6;
+}
+
+/* UNREAD NOTIFICATIONS */
+
+.cn-stat-unread {
+    background: #fff4df;
+    border-color: #f2e4c5;
+    color: #b78128;
+}
+
+.cn-stat-unread .cn-stat-icon {
+    background: #fce8bd;
+}
+
+/* READ NOTIFICATIONS */
+
+.cn-stat-read {
+    background: #e5f4eb;
+    border-color: #d0eadb;
+    color: #278363;
+}
+
+.cn-stat-read .cn-stat-icon {
+    background: #cdebd9;
+}
+
+
+.cn-notification-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 18px;
+}
+
+.cn-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+.cn-section-heading h2 {
+    font-size: 17px;
+    font-weight: 700;
+
+    color: #302047;
+
+    margin-bottom: 4px;
+}
+
+.cn-section-heading p {
+    font-size: 12px;
+    color: #746780;
+}
+
+
+.cn-mark-all-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    min-height: 36px;
+    padding: 8px 13px;
+
+    background: #f5effb;
+
+    border: 1px solid #e7dcef;
+    border-radius: 7px;
+
+    color: #7549bd;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.cn-mark-all-btn .icon {
+    font-size: 17px;
+}
+
+.cn-mark-all-btn:hover:not(:disabled) {
+    background: #7549bd;
+    border-color: #7549bd;
+    color: #ffffff;
+}
+
+.cn-mark-all-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+.cn-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid #eee8f4;
+}
+
+.cn-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    min-height: 34px;
+    padding: 7px 12px;
+
+    background: #faf7fd;
+
+    border: 1px solid #e7dcef;
+    border-radius: 7px;
+
+    color: #746780;
+
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.cn-filter-btn span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 19px;
+    height: 19px;
+
+    padding: 0 5px;
+
+    background: #eee3fa;
+    border-radius: 5px;
+
+    color: #7549bd;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.cn-filter-btn:hover {
+    background: #eee3fa;
+    color: #7549bd;
+}
+
+.cn-filter-btn.active {
+    background: #7549bd;
+    border-color: #7549bd;
+    color: #ffffff;
+}
+
+.cn-filter-btn.active span {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.cn-notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cn-notification-item {
+    position: relative;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    min-width: 0;
+    padding: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #e7dcef;
+    border-radius: 9px;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+/* UNREAD NOTIFICATION */
+
+.cn-notification-item.unread {
+    background: #f9f5ff;
+    border-color: #e4d5f2;
+
+    border-left: 3px solid #9566cf;
+}
+
+/* READ NOTIFICATION */
+
+.cn-notification-item.read {
+    background: #ffffff;
+    border-left: 3px solid #eee8f4;
+}
+
+.cn-notification-item:hover {
+    border-color: #cdb6e9;
+}
+
+.cn-notification-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+    border-radius: 10px;
+
+    font-size: 21px;
+}
+
+/* GENERAL NOTIFICATION */
+
+.cn-type-general {
+    background: #eee3fa;
+    color: #7549bd;
+}
+
+/* PENDING BOOKING */
+
+.cn-type-pending {
+    background: #fff1d6;
+    color: #a77419;
+}
+
+/* CONFIRMED BOOKING */
+
+.cn-type-confirmed {
+    background: #e1f3e8;
+    color: #278363;
+}
+
+/* COMPLETED BOOKING */
+
+.cn-type-completed {
+    background: #e5edfc;
+    color: #4478c3;
+}
+
+/* DECLINED BOOKING */
+
+.cn-type-declined {
+    background: #fce6e6;
+    color: #b64b4b;
+}
+
+/* CANCELLED BOOKING */
+
+.cn-type-cancelled {
+    background: #eeeaf2;
+    color: #81758e;
+}
+
+.cn-notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.cn-notification-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 6px;
+}
+
+.cn-notification-heading h3 {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    color: #302047;
+
+    overflow-wrap: anywhere;
+}
+
+.cn-notification-item.read h3 {
+    font-weight: 600;
+}
+
+/* NEW NOTIFICATION LABEL */
+
+.cn-new-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 3px 7px;
+
+    background: #eee3fa;
+    border-radius: 5px;
+
+    color: #7549bd;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* NOTIFICATION MESSAGE */
+
+.cn-notification-content p {
+    color: #746780;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+    margin-bottom: 9px;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* BOOKING REFERENCE */
+
+.cn-booking-reference {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    max-width: 100%;
+
+    padding: 5px 8px;
+    margin-bottom: 10px;
+
+    background: #f1e8fc;
+    border-radius: 5px;
+
+    color: #7549bd;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+}
+
+.cn-booking-reference .icon {
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.cn-notification-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.cn-notification-meta > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #9b8ca9;
+
+    font-size: 10px;
+}
+
+.cn-notification-meta .icon {
+    font-size: 12px;
+}
+
+.cn-view-booking {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #7549bd;
+
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cn-view-booking:hover {
+    color: #593297;
+    text-decoration: underline;
+}
+
+
+.cn-notification-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+}
+
+.cn-unread-dot {
+    display: block;
+
+    width: 8px;
+    height: 8px;
+
+    margin-top: 3px;
+
+    background: #7549bd;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 3px rgba(117, 73, 189, 0.1);
+}
+
+.cn-read-form {
+    margin: 0;
+}
+
+/* MARK INDIVIDUAL NOTIFICATION AS READ */
+
+.cn-mark-read-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    padding: 0;
+
+    background: #f1e8fc;
+
+    border: 1px solid #e4d5f2;
+    border-radius: 7px;
+
+    color: #7549bd;
+
+    font-family: inherit;
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.cn-mark-read-btn:hover:not(:disabled) {
+    background: #7549bd;
+    border-color: #7549bd;
+    color: #ffffff;
+}
+
+.cn-mark-read-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ALREADY READ INDICATOR */
+
+.cn-read-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    color: #9b8ca9;
+
+    font-size: 18px;
+}
+
+.cn-list-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 14px;
+    margin-top: 12px;
+
+    border-top: 1px solid #eee8f4;
+
+    color: #9b8ca9;
+    font-size: 11px;
+}
+
+
+.cn-empty-state {
+    min-height: 230px;
+    padding: 25px 15px;
+}
+
+.cn-empty-state .cd-secondary-btn {
+    margin-top: 10px;
+}
+
+.cn-reminder {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #f1e8fc;
+
+    border: 1px solid #e4d5f2;
+    border-radius: 10px;
+}
+
+.cn-reminder-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    background: #e5d5f6;
+    border-radius: 8px;
+
+    color: #7549bd;
+    font-size: 19px;
+}
+
+.cn-reminder h3 {
+    font-size: 13px;
+    font-weight: 700;
+
+    color: #593297;
+
+    margin-bottom: 5px;
+}
+
+.cn-reminder p {
+    font-size: 12px;
+    line-height: 1.6;
+
+    color: #746780;
+}
+
+.cn-mark-all-btn:focus-visible,
+.cn-mark-read-btn:focus-visible,
+.cn-filter-btn:focus-visible,
+.cn-view-booking:focus-visible {
+    outline: 2px solid #9566cf;
+    outline-offset: 3px;
+}
+
+/* LOADING SPINNER */
+
+.cn-loading {
+    animation: cn-spin 0.8s linear infinite;
+}
+
+@keyframes cn-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+@media (min-width: 1101px) and (max-height: 850px) {
+
+    .cd-main.cn-main {
+        gap: 12px;
+    }
+
+    .cn-main .cd-welcome {
+        min-height: 115px;
+    }
+
+    .cn-stats-grid {
+        gap: 12px;
+    }
+
+    .cn-stat-card {
+        padding: 12px;
+    }
+
+    .cn-stat-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .cn-stat-info strong {
+        font-size: 24px;
+    }
+
+    .cn-notification-panel {
+        padding: 14px;
+    }
+
+    .cn-section-heading {
+        margin-bottom: 12px;
+    }
+
+    .cn-filters {
+        margin-bottom: 12px;
+        padding-bottom: 12px;
+    }
+
+    .cn-notification-item {
+        padding: 12px;
+    }
+
+    .cn-notification-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .cn-reminder {
+        padding: 12px;
+    }
+
+}
+
+@media (max-width: 1200px) {
+
+    .cn-stat-card {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .cn-notification-panel {
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cd-main.cn-main {
+        gap: 12px;
+    }
+
+    .cn-main .cd-welcome {
+        min-height: auto;
+    }
+
+    .cn-stats-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+    .cn-stat-card {
+        flex-direction: column;
+        gap: 8px;
+
+        padding: 10px;
+    }
+
+    .cn-stat-icon {
+        width: 30px;
+        height: 30px;
+
+        font-size: 16px;
+    }
+
+    .cn-stat-info span {
+        font-size: 10px;
+    }
+
+    .cn-stat-info strong {
+        font-size: 23px;
+    }
+
+    .cn-stat-info small {
+        display: none;
+    }
+
+    .cn-notification-panel {
+        padding: 12px;
+    }
+
+    .cn-section-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .cn-section-heading h2 {
+        font-size: 16px;
+    }
+
+    .cn-mark-all-btn {
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .cn-filters {
+        gap: 6px;
+    }
+
+    .cn-filter-btn {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+
+    .cn-notification-item {
+        padding: 11px;
+        gap: 9px;
+    }
+
+    .cn-notification-icon {
+        width: 32px;
+        height: 32px;
+
+        border-radius: 8px;
+
+        font-size: 17px;
+    }
+
+    .cn-notification-heading h3 {
+        font-size: 12px;
+    }
+
+    .cn-notification-content p {
+        font-size: 11px;
+    }
+
+    .cn-notification-meta {
+        gap: 8px;
+    }
+
+    .cn-notification-meta > span {
+        font-size: 9px;
+    }
+
+    .cn-view-booking {
+        font-size: 10px;
+    }
+
+    .cn-notification-actions {
+        gap: 8px;
+    }
+
+    .cn-mark-read-btn,
+    .cn-read-indicator {
+        width: 26px;
+        height: 26px;
+
+        font-size: 15px;
+    }
+
+    .cn-reminder {
+        padding: 12px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .cn-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cn-stat-card {
+        flex-direction: row;
+    }
+
+    .cn-stat-info small {
+        display: block;
+    }
+
+    .cn-section-heading form,
+    .cn-mark-all-btn {
+        width: 100%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cn-notification-item,
+    .cn-mark-all-btn,
+    .cn-mark-read-btn,
+    .cn-filter-btn {
+        transition: none;
+    }
+
+    .cn-loading {
+        animation: none;
+    }
+
+}
+/* Compact notification redesign — scoped to this page */
+.cn-main .cn-notification-list { gap: 10px; }
+.cn-main .cn-notification-item {
+    display: grid; grid-template-columns: 42px minmax(0,1fr) auto;
+    align-items: start; gap: 14px; padding: 16px;
+    height: auto; min-height: 0; border-radius: 12px;
+    border: 1px solid #e8e0f0; background: #fff;
+}
+.cn-main .cn-notification-item.unread { background: #f8f4fd; border-color: #e4d5f2; border-left: 3px solid #9566cf; }
+.cn-main .cn-notification-item.read { background: #fff; border-left: 3px solid #e8e0f0; }
+.cn-main .cn-notification-icon { width: 42px; height: 42px; border-radius: 11px; font-size: 21px; }
+.cn-main .cn-notification-content { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 7px; min-width: 0; height: auto; text-align: left; }
+.cn-main .cn-notification-heading { width: 100%; margin: 0; gap: 8px; }
+.cn-main .cn-notification-heading h3 { margin: 0; font-size: 15px; line-height: 1.4; }
+.cn-main .cn-notification-time { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; color: #786b88; font-size: 11px; font-weight: 400; }
+.cn-main .cn-notification-content .cn-message { display: block; width: 100%; min-height: 0; height: auto; margin: 0; padding: 0; text-align: left; white-space: normal; overflow-wrap: anywhere; color: #746780; font-size: 13px; line-height: 1.6; }
+.cn-main .cn-booking-reference { margin: 2px 0 0; padding: 4px 8px; font-size: 11px; }
+.cn-main .cn-notification-meta { margin: 0; gap: 10px; }
+.cn-main .cn-view-booking { font-size: 12px; }
+.cn-main .cn-notification-actions { flex-direction: row; align-items: center; gap: 10px; }
+.cn-main .cn-unread-dot { margin: 0; width: 7px; height: 7px; }
+.cn-main .cn-mark-read-btn, .cn-main .cn-read-indicator { width: 34px; height: 34px; }
+.cn-main .cn-filter-btn { border-radius: 8px; }
+.cn-main .cn-section-heading h2 { font-size: 19px; }
+@media (max-width: 600px) {
+    .cn-main .cn-notification-item { grid-template-columns: 32px minmax(0,1fr) auto; gap: 9px; padding: 12px; }
+    .cn-main .cn-notification-icon { width: 32px; height: 32px; font-size: 17px; }
+    .cn-main .cn-notification-heading h3 { font-size: 13px; }
+    .cn-main .cn-notification-time { margin-left: 0; flex-basis: 100%; font-size: 10px; }
+    .cn-main .cn-notification-content .cn-message { font-size: 12px; }
+    .cn-main .cn-notification-actions { flex-direction: column; gap: 8px; }
+    .cn-main .cn-mark-read-btn, .cn-main .cn-read-indicator { width: 30px; height: 30px; }
+    .cn-main .cn-booking-reference { font-size: 10px; }
+}
+
+.cn-main .cn-view-booking-form {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+.cn-main button.cn-view-booking {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font-family: inherit;
+    line-height: 1.5;
+    cursor: pointer;
+    text-align: left;
+}
+
+.cn-main button.cn-view-booking:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    text-decoration: none;
+}
+
+.cn-main button.cn-view-booking .icon {
+    flex-shrink: 0;
+}

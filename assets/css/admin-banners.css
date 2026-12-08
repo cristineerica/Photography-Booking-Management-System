@@ -1,0 +1,253 @@
+/* SAME VIOLET BANNER ON ALL ADMIN PAGES */
+
+.dashboard-body .welcome-banner,
+.dashboard-body .bookings-hero,
+.dashboard-body .packages-hero,
+.dashboard-body .package-hero,
+.dashboard-body .users-hero,
+.dashboard-body .user-hero {
+    box-sizing: border-box !important;
+
+    width: 100% !important;
+    height: 155px !important;
+    min-height: 155px !important;
+    max-height: 155px !important;
+
+    margin: 0 0 22px !important;
+    padding: 28px 32px !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 20px !important;
+
+    border-radius: 16px !important;
+    overflow: hidden !important;
+
+    background:
+        linear-gradient(
+            100deg,
+            rgba(37, 17, 67, 0.96),
+            rgba(69, 31, 109, 0.80),
+            rgba(91, 41, 126, 0.40)
+        ),
+        url("../images/dashboard-bg.jpg")
+        center / cover no-repeat !important;
+
+    color: #ffffff !important;
+
+    box-shadow:
+        0 12px 28px rgba(57, 26, 95, 0.18) !important;
+}
+
+/* CONSISTENT HEADINGS */
+
+.dashboard-body .welcome-banner h2,
+.dashboard-body .bookings-hero h2,
+.dashboard-body .packages-hero h2,
+.dashboard-body .package-hero h2,
+.dashboard-body .users-hero h2,
+.dashboard-body .user-hero h2 {
+    margin: 0 !important;
+    font-size: 26px !important;
+    line-height: 1.25 !important;
+    color: #ffffff !important;
+}
+
+/* CONSISTENT DESCRIPTIONS */
+
+.dashboard-body .welcome-banner p,
+.dashboard-body .bookings-hero p,
+.dashboard-body .packages-hero p,
+.dashboard-body .package-hero p,
+.dashboard-body .users-hero p,
+.dashboard-body .user-hero p {
+    margin-top: 9px !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    color: #eadcf8 !important;
+}
+
+/* DASHBOARD ADMINISTRATOR POSITION*/
+
+.pbms-dashboard .welcome-banner {
+    position: relative !important;
+}
+
+/* Keep the welcome text on the left */
+
+.pbms-dashboard .welcome-content {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+    padding-right: 210px;
+}
+
+/* Administrator at the upper-right */
+
+.pbms-dashboard .welcome-banner .banner-right {
+    position: absolute !important;
+
+    top: 16px !important;
+    right: 28px !important;
+    bottom: auto !important;
+    left: auto !important;
+
+    z-index: 2;
+
+    width: auto !important;
+    min-width: 175px;
+    max-width: 220px;
+
+    height: auto !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    align-self: auto !important;
+
+    gap: 10px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.pbms-dashboard .banner-admin {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px;
+    width: auto !important;
+}
+
+.pbms-dashboard .banner-admin .avatar {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    background: #eadcfb;
+    color: #7047b9;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.pbms-dashboard .banner-admin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: left;
+}
+
+.pbms-dashboard .banner-admin-info strong {
+    color: #ffffff !important;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pbms-dashboard .banner-admin-info small {
+    color: #eadcf8 !important;
+    font-size: 10px;
+}
+
+/* Date below administrator */
+
+.pbms-dashboard .banner-right .welcome-date {
+    position: static !important;
+    align-self: flex-end !important;
+
+    margin: 0 !important;
+    padding: 9px 12px;
+
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+/*SEARCH BAR RULES */
+
+/* Dashboard: no search bar */
+
+.pbms-dashboard .search-box,
+.pbms-dashboard .banner-search,
+.pbms-dashboard #dashboardSearch {
+    display: none !important;
+}
+
+/* Keep management search bars available */
+
+.booking-search,
+.package-search,
+.user-search,
+.users-search {
+    min-width: 0;
+}
+
+.booking-search input,
+.package-search input,
+.user-search input,
+.users-search input {
+    min-width: 0;
+    font-family: inherit;
+}
+
+@media (max-width: 900px) {
+    .pbms-dashboard .welcome-content {
+        padding-right: 185px;
+    }
+
+    .pbms-dashboard .welcome-banner .banner-right {
+        right: 18px !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard-body .welcome-banner,
+    .dashboard-body .bookings-hero,
+    .dashboard-body .packages-hero,
+    .dashboard-body .package-hero,
+    .dashboard-body .users-hero,
+    .dashboard-body .user-hero {
+        height: auto !important;
+        min-height: 155px !important;
+        max-height: none !important;
+        padding: 23px !important;
+    }
+
+    .dashboard-body .welcome-banner h2,
+    .dashboard-body .bookings-hero h2,
+    .dashboard-body .packages-hero h2,
+    .dashboard-body .package-hero h2,
+    .dashboard-body .users-hero h2,
+    .dashboard-body .user-hero h2 {
+        font-size: 21px !important;
+    }
+
+    .pbms-dashboard .welcome-content {
+        padding-right: 0;
+        padding-top: 65px;
+    }
+
+    .pbms-dashboard .welcome-banner .banner-right {
+        top: 12px !important;
+        right: 15px !important;
+    }
+
+    .pbms-dashboard .welcome-banner {
+        align-items: flex-start !important;
+    }
+}

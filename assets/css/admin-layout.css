@@ -1,0 +1,78 @@
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Shared content spacing */
+
+.dashboard-body {
+    padding: 25px 28px;
+}
+
+/* Management search bars */
+
+.booking-search,
+.package-search,
+.user-search,
+.users-search {
+    min-width: 0;
+}
+
+.booking-search input,
+.package-search input,
+.user-search input,
+.users-search input {
+    min-width: 0;
+    font-family: inherit;
+}
+
+/* Search bar used in a management panel */
+
+.pbms-panel-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 43px;
+
+    margin-bottom: 20px;
+    padding: 0 14px;
+
+    border: 1px solid #e3d8ee;
+    border-radius: 9px;
+
+    background: #f8f5fb;
+}
+
+.pbms-panel-search input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 12px;
+    color: #281c3b;
+}
+
+.pbms-panel-search:focus-within {
+    border-color: #9068ca;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    .dashboard-body {
+        padding: 20px 15px;
+    }
+}

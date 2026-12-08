@@ -1,0 +1,701 @@
+
+
+.cd-main.cd-inner-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-height: 100vh;
+}
+
+.cd-inner-page .cd-welcome {
+    width: 100%;
+    min-height: 130px;
+}
+
+.cd-inner-page .cd-footer {
+    margin-top: auto;
+}
+
+/* BOOKING CONTENT GRID */
+
+.cb-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    width: 100%;
+}
+
+.cb-grid > * {
+    min-width: 0;
+}
+
+/* BOOKING PANELS */
+
+.cb-form-panel,
+.cb-summary-panel {
+    padding: 18px;
+    min-width: 0;
+    min-height: 0;
+}
+
+.cb-form-panel .cd-panel-heading,
+.cb-summary-panel .cd-panel-heading {
+    margin-bottom: 18px;
+}
+
+.cb-right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+/* BOOKING FORM */
+
+.cb-form {
+    width: 100%;
+}
+
+.cb-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+    min-width: 0;
+}
+
+.cb-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--cd-heading, #302047);
+}
+
+.cb-required {
+    color: #c45270;
+    margin-left: 2px;
+}
+
+.cb-optional {
+    color: #9b8ca9;
+    font-size: 11px;
+    font-weight: 400;
+    margin-left: 3px;
+}
+
+/* INPUT FIELDS */
+
+.cb-form-group input,
+.cb-form-group select,
+.cb-form-group textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--cd-heading, #302047);
+    background: #fcfaff;
+    border: 1px solid #e2d7ed;
+    border-radius: 8px;
+    padding: 10px 12px;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.cb-form-group input,
+.cb-form-group select {
+    min-height: 41px;
+}
+
+.cb-form-group textarea {
+    min-height: 82px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.cb-form-group input::placeholder,
+.cb-form-group textarea::placeholder {
+    color: #a095ac;
+}
+
+.cb-form-group select {
+    cursor: pointer;
+}
+
+.cb-form-group input:focus,
+.cb-form-group select:focus,
+.cb-form-group textarea:focus {
+    border-color: #9566cf;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(117, 73, 189, 0.09);
+}
+
+.cb-form-group small {
+    font-size: 11px;
+    color: var(--cd-muted, #9b8ca9);
+    line-height: 1.5;
+}
+
+/* DATE AND TIME */
+
+.cb-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.cb-form input[type="date"],
+.cb-form input[type="time"] {
+    cursor: pointer;
+}
+
+.cb-form input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.65;
+}
+
+/* PSGC API - LOCATION SELECTOR*/
+
+#psgcFields[hidden] {
+    display: none !important;
+}
+
+#psgcFields:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    margin-bottom: 15px;
+    background: #f8f4fc;
+    border: 1px solid #e2d4ef;
+    border-radius: 11px;
+    box-sizing: border-box;
+}
+
+/* LOCATION SELECTOR HEADING */
+
+#psgcFields::before {
+    content: "Event Location";
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: #593297;
+    padding-bottom: 11px;
+    margin-bottom: 3px;
+    border-bottom: 1px solid #e5d9f0;
+}
+
+/* LOCATION LABELS */
+
+#psgcFields label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #593b7e;
+    margin-top: 3px;
+    margin-bottom: 0;
+}
+
+/* LOCATION INPUTS AND DROPDOWNS */
+
+#psgcFields select,
+#psgcFields input {
+    width: 100%;
+    min-width: 0;
+    min-height: 41px;
+    padding: 10px 12px;
+    background: #ffffff;
+    border: 1px solid #dfd1ec;
+    border-radius: 8px;
+    color: #302047;
+    font-family: inherit;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+#psgcFields select {
+    cursor: pointer;
+}
+
+#psgcFields select:focus,
+#psgcFields input:focus {
+    outline: none;
+    border-color: #9566cf;
+    box-shadow: 0 0 0 3px rgba(117, 73, 189, 0.10);
+}
+
+/* DISABLED LOCATION FIELDS */
+
+#psgcFields select:disabled,
+#psgcFields input:disabled {
+    background: #eee9f3;
+    border-color: #e3dbe9;
+    color: #8c8198;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+#psgcFields select option {
+    background: #ffffff;
+    color: #302047;
+}
+
+/* SPECIFIC VENUE */
+
+#psgcVenue {
+    margin-bottom: 3px;
+}
+
+#psgcVenue::placeholder {
+    color: #a095ac;
+}
+
+/* API STATUS MESSAGE */
+
+#psgcStatus {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 4px;
+    background: #eee4fa;
+    border: 1px solid #e2d2f2;
+    border-radius: 7px;
+    color: #69439f;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+/* COMPLETE EVENT ADDRESS */
+
+#location {
+    min-height: 43px;
+    background: #fcfaff;
+    border: 1px solid #d9c8e9;
+    color: #302047;
+}
+
+#location:focus {
+    background: #ffffff;
+    border-color: #9566cf;
+    box-shadow: 0 0 0 3px rgba(117, 73, 189, 0.09);
+}
+
+#dateAvailability.is-success {
+    color: #267958;
+    font-weight: 500;
+}
+
+#dateAvailability.is-error {
+    color: #b43a52;
+    font-weight: 500;
+}
+
+#eventDate.is-invalid {
+    background: #fff6f8;
+    border-color: #d66a83;
+}
+
+#eventDate.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(196, 82, 112, 0.10);
+}
+
+.cb-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 14px;
+    border-top: 1px solid var(--cd-border, #e7dcef);
+}
+
+.cb-form-actions .cd-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 39px;
+    padding: 10px 20px;
+}
+
+.cb-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 39px;
+    padding: 10px 17px;
+    background: linear-gradient(135deg, #7549bd, #9566cf);
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.cb-submit-btn .icon {
+    font-size: 16px;
+}
+
+.cb-submit-btn:hover {
+    background: #593297;
+    box-shadow: 0 4px 12px rgba(117, 73, 189, 0.18);
+}
+
+.cb-submit-btn:focus-visible {
+    outline: 2px solid #7549bd;
+    outline-offset: 3px;
+}
+
+.cb-submit-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.cb-package-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    padding: 15px;
+    margin-bottom: 17px;
+    background: #f8f4fc;
+    border: 1px dashed #dccbeb;
+    border-radius: 10px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.cb-package-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #eee3fa;
+    color: #7549bd;
+    font-size: 20px;
+    margin-bottom: 9px;
+}
+
+.cb-package-preview h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #593297;
+    margin-bottom: 6px;
+}
+
+.cb-package-preview p {
+    font-size: 12px;
+    color: var(--cd-text, #746780);
+    line-height: 1.6;
+}
+
+.cb-summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.cb-summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.cb-summary-row > span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--cd-text, #746780);
+}
+
+.cb-summary-row .icon {
+    color: #7549bd;
+    font-size: 16px;
+}
+
+.cb-summary-row strong {
+    text-align: right;
+    font-weight: 600;
+    color: var(--cd-heading, #302047);
+    overflow-wrap: anywhere;
+}
+
+.cb-summary-total {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 17px;
+    padding-top: 15px;
+    border-top: 1px solid var(--cd-border, #e7dcef);
+}
+
+.cb-summary-total span {
+    font-size: 12px;
+    color: var(--cd-text, #746780);
+    font-weight: 500;
+}
+
+.cb-summary-total strong {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #7549bd;
+    overflow-wrap: anywhere;
+}
+
+.cb-reminder {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+    background: #fcebd2;
+    border: 1px solid #f4dcb6;
+    border-radius: 12px;
+}
+
+.cb-reminder-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    background: #f9dfb7;
+    color: #b87920;
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.cb-reminder h3 {
+    color: #a66b1e;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.cb-reminder p {
+    color: #95713f;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.cb-alert {
+    padding: 12px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.cb-success {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #d7f1e5;
+    border: 1px solid #b7e6cd;
+    color: #267958;
+}
+
+.cb-success .icon {
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.cb-error {
+    background: #ffeaee;
+    border: 1px solid #f3c5cf;
+    color: #b43a52;
+}
+
+.cb-error p + p {
+    margin-top: 5px;
+}
+
+@media (min-width: 1101px) and (max-height: 850px) {
+
+    .cd-main.cd-inner-page {
+        gap: 12px;
+    }
+
+    .cd-inner-page .cd-welcome {
+        min-height: 115px;
+    }
+
+    .cb-grid,
+    .cb-right-panel {
+        gap: 12px;
+    }
+
+    .cb-form-panel,
+    .cb-summary-panel {
+        padding: 15px;
+    }
+
+    .cb-form-panel .cd-panel-heading,
+    .cb-summary-panel .cd-panel-heading {
+        margin-bottom: 14px;
+    }
+
+    .cb-form-group {
+        margin-bottom: 12px;
+        gap: 5px;
+    }
+
+    .cb-form-group input,
+    .cb-form-group select {
+        min-height: 37px;
+        padding: 8px 11px;
+    }
+
+    .cb-form-group textarea {
+        min-height: 68px;
+        padding: 8px 11px;
+    }
+
+    .cb-form-actions {
+        padding-top: 12px;
+    }
+
+    .cb-package-preview {
+        min-height: 105px;
+        padding: 12px;
+        margin-bottom: 13px;
+    }
+
+    .cb-summary-details {
+        gap: 10px;
+    }
+
+    .cb-summary-total {
+        margin-top: 13px;
+        padding-top: 12px;
+    }
+
+    .cb-summary-total strong {
+        font-size: 26px;
+    }
+
+    .cb-reminder {
+        padding: 12px;
+    }
+
+    #psgcFields:not([hidden]) {
+        padding: 13px;
+        gap: 7px;
+    }
+
+    #psgcFields select,
+    #psgcFields input {
+        min-height: 37px;
+        padding: 8px 11px;
+    }
+
+    #psgcFields::before {
+        font-size: 14px;
+        padding-bottom: 9px;
+    }
+}
+
+@media (max-width: 1100px) {
+
+    .cb-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cb-right-panel {
+        gap: 12px;
+    }
+
+    .cb-form-panel,
+    .cb-summary-panel {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .cd-main.cd-inner-page {
+        gap: 12px;
+    }
+
+    .cd-inner-page .cd-welcome {
+        min-height: auto;
+    }
+
+    .cb-grid {
+        gap: 12px;
+    }
+
+    .cb-form-panel,
+    .cb-summary-panel {
+        padding: 15px;
+    }
+
+    .cb-form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .cb-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .cb-form-actions .cd-secondary-btn,
+    .cb-submit-btn {
+        width: 100%;
+    }
+
+    .cb-summary-total strong {
+        font-size: 25px;
+    }
+
+    #psgcFields:not([hidden]) {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    #psgcFields select,
+    #psgcFields input {
+        min-height: 43px;
+        font-size: 14px;
+    }
+
+    #psgcStatus {
+        font-size: 11px;
+        padding: 9px 10px;
+    }
+
+    #location {
+        min-height: 43px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cb-form-group input,
+    .cb-form-group select,
+    .cb-form-group textarea,
+    .cb-submit-btn,
+    #psgcFields input,
+    #psgcFields select {
+        transition: none;
+    }
+}
