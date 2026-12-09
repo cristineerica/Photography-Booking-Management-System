@@ -32,7 +32,7 @@ function syncBookingLifecycle(mysqli $conn): void
             "SELECT id, client_id, booking_code, status
              FROM bookings
              WHERE event_date < ?
-             AND status IN ('pending', 'confirmed')
+             AND status = 'pending'
              FOR UPDATE"
         );
 
@@ -50,13 +50,9 @@ function syncBookingLifecycle(mysqli $conn): void
             $oldStatus = $booking["status"];
             $bookingCode = $booking["booking_code"];
 
-            $newStatus = $oldStatus === "confirmed"
-                ? "completed"
-                : "expired";
+            $newStatus = "expired";
 
-            $remarks = $newStatus === "completed"
-                ? "Automatically completed because the event date has passed."
-                : "Automatically expired because the event date has passed without confirmation.";
+            $remarks = "Automatically marked as unconfirmed because the event date has passed without admin approval.";
 
             $stmt = $conn->prepare(
                 "UPDATE bookings
@@ -99,13 +95,9 @@ function syncBookingLifecycle(mysqli $conn): void
             $stmt->execute();
             $stmt->close();
 
-            $title = $newStatus === "completed"
-                ? "Booking Completed"
-                : "Booking Expired";
+            $title = "Booking Unconfirmed";
 
-            $message = $newStatus === "completed"
-                ? "Your booking $bookingCode has been marked as completed."
-                : "Your booking $bookingCode has expired because its event date has passed without confirmation.";
+            $message = "Your booking $bookingCode has been marked as unconfirmed because the event date has passed without admin approval.";
 
             $stmt = $conn->prepare(
                 "INSERT INTO notifications
